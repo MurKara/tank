@@ -1,7 +1,8 @@
 # Tank Workshop
 
 Build a Panzer III on your own desk with your own hands, in the browser of a Meta Quest 3S.
-This first version has step 1 of the build: the lower hull and its torsion bars.
+This first version has two steps of the build: the lower hull with its torsion bars, then the engine, gearbox
+and drive shaft.
 
 Open https://murkara.github.io/tank/ in the headset's browser. There is nothing to install.
 On a phone or PC you can only turn the tank and look at it.
