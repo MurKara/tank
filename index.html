@@ -6,13 +6,22 @@
     <meta name="robots" content="noindex" />
     <title>Tank Workshop</title>
     <link rel="icon" href="data:," />
-    <style>body{box-sizing:border-box;text-align:center;color:#f3efe4;background:#2f3a33;place-content:center;justify-items:center;gap:1.5rem;min-height:100vh;margin:0;padding:1.5rem;font:1.5rem/1.4 system-ui,sans-serif;display:grid}h1{margin:0;font-size:3rem;line-height:1.1}p{max-width:24em;margin:0}#detail{color:#c9c5b8;overflow-wrap:anywhere;font-size:1rem}#detail:empty{display:none}button{color:#1d231f;cursor:pointer;background:#ffd24a;border:0;border-radius:1rem;padding:1.5rem 4rem;font:700 2rem/1 system-ui,sans-serif}button:hover{background:#ffdf7d}button:focus-visible{outline-offset:4px;outline:4px solid #fff}button:disabled{opacity:.5;cursor:default}</style>
-    <script type="module" crossorigin src="./assets/index-CDMK-kLb.js"></script>
+    <style>body{box-sizing:border-box;text-align:center;color:#f3efe4;background:#2f3a33;place-content:center;justify-items:center;gap:1.5rem;min-height:100vh;margin:0;padding:1.5rem;font:1.5rem/1.4 system-ui,sans-serif;display:grid}h1{margin:0;font-size:3rem;line-height:1.1}p{max-width:24em;margin:0}#detail{color:#c9c5b8;overflow-wrap:anywhere;font-size:1rem}#detail:empty{display:none}button{color:#1d231f;cursor:pointer;background:#ffd24a;border:0;border-radius:1rem;padding:1.5rem 4rem;font:700 2rem/1 system-ui,sans-serif}button:hover{background:#ffdf7d}button:focus-visible{outline-offset:4px;outline:4px solid #fff}button+button{color:#f3efe4;background:#4a5a52}button+button:hover{background:#5b6d64}#actions{flex-wrap:wrap;justify-content:center;gap:1rem;display:flex}#actions:empty{display:none}#loading{width:min(20rem,80vw)}#tank{touch-action:none;cursor:grab;width:min(44rem,90vw);height:min(26rem,50vh)}[hidden]{display:none!important}</style>
+    <script type="module" crossorigin src="./assets/index-DfMu0h7E.js"></script>
   </head>
   <body>
     <h1>Tank Workshop</h1>
-    <p id="message" role="status">Getting ready…</p>
-    <button id="start" type="button" hidden>Start</button>
+    <p id="message" role="status">Getting your tank…</p>
+    <svg id="loading" viewBox="0 0 200 80" role="img" aria-label="A tank">
+      <defs>
+        <path id="outline" d="M8 46 L22 34 H70 V18 H76 L80 12 H122 L130 20 V34 H186 L192 46 L180 66 H26 Z M4 22 H70 V27 H4 Z" />
+        <clipPath id="part"><rect id="fill" width="0" height="80" /></clipPath>
+      </defs>
+      <use href="#outline" fill="#ffd24a" clip-path="url(#part)" />
+      <use href="#outline" fill="none" stroke="#f3efe4" stroke-width="2" stroke-linejoin="round" />
+    </svg>
+    <div id="actions"></div>
+    <div id="tank" hidden></div>
     <p id="detail"></p>
     <noscript><p>This page needs JavaScript.</p></noscript>
   </body>
